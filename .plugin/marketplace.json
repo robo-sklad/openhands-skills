@@ -1,0 +1,28 @@
+{
+  "name": "openhands-skills",
+  "owner": {
+    "name": "robo-sklad"
+  },
+  "metadata": {
+    "description": "Приватные навыки OpenHands для работы в общем Chrome на VPS.",
+    "maintainer": "robo-sklad"
+  },
+  "plugins": [
+    {
+      "name": "shared-server-browser",
+      "source": "./skills/shared-server-browser",
+      "description": "Подключение к общему Chrome Александра на VPS через Tailscale и cdp-guard (только 127.0.0.1:9226). Использовать для серверного браузера, Taobao и AliExpress.",
+      "defaultEnabled": true,
+      "keywords": [
+        "серверный браузер",
+        "общий браузер",
+        "браузер на сервере",
+        "браузер",
+        "taobao",
+        "таобао",
+        "aliexpress",
+        "алиэкспресс"
+      ]
+    }
+  ]
+}

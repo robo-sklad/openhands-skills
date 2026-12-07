@@ -1,2 +1,37 @@
 # openhands-skills
-Private OpenHands skills for the shared VPS Chrome (cdp-guard).
+
+Приватный каталог навыков для облачного OpenHands ([app.all-hands.dev](https://app.all-hands.dev)). Сейчас в нём один навык: подключение к общему Chrome на VPS через защищённый вход `127.0.0.1:9226`.
+
+В репозитории нет секретов, паролей и ссылок на VNC. Ключ Tailscale (`TS_AUTHKEY`) хранится только в Secrets облачного OpenHands и в чат не пишется.
+
+## Состав
+
+```
+.plugin/marketplace.json
+skills/shared-server-browser/SKILL.md
+README.md
+```
+
+Формат каталога — как у официального [OpenHands/extensions](https://github.com/OpenHands/extensions): файл `.plugin/marketplace.json` со списком `plugins`, каждый навык в `skills/<имя>/SKILL.md`.
+
+## Как подключить в OpenHands Cloud
+
+1. Откройте **Settings → Skills**.
+2. В блоке **Marketplaces** нажмите **+ Add Repository**.
+3. Укажите:
+   - **URL:** `https://github.com/robo-sklad/openhands-skills`
+   - **Branch:** `main`
+   - **Path:** оставьте пустым (каталог лежит в корне репозитория)
+4. Сохраните marketplace.
+5. Включите переключатель **Auto-Load** у этого marketplace и сохраните ещё раз.
+6. Проверяйте в **новом** разговоре: уже открытый чат настройку не подхватит.
+
+Аккаунт OpenHands должен быть связан с GitHub-пользователем, у которого есть доступ к этому приватному репозиторию.
+
+Постоянного поля «всегда загружать этот SKILL.md» в формате навыка нет. Auto-Load добавляет навыки каталога в каждый новый разговор; ключевые слова в `triggers` дополнительно подставляют полный текст, когда в сообщении есть «серверный браузер», Taobao, AliExpress и т.п.
+
+## Документация формата
+
+- [Skills Overview](https://docs.openhands.dev/overview/skills)
+- [Agent Skills & Context](https://docs.openhands.dev/sdk/guides/skill)
+- [Skills and Plugins](https://docs.openhands.dev/enterprise/skills-and-plugins) (регистрация marketplace, Auto-Load, частные репозитории)
