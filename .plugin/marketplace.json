@@ -4,7 +4,7 @@
     "name": "robo-sklad"
   },
   "metadata": {
-    "description": "Приватные навыки OpenHands для работы в общем Chrome на VPS.",
+    "description": "Навыки OpenHands: общий Chrome на VPS и публикация карточек сайта чпу-склад.рф в GitHub.",
     "maintainer": "robo-sklad"
   },
   "plugins": [
@@ -22,6 +22,23 @@
         "таобао",
         "aliexpress",
         "алиэкспресс"
+      ]
+    },
+    {
+      "name": "chpu-sklad-site-github",
+      "source": "./skills/chpu-sklad-site-github",
+      "description": "Публикация карточек и правок сайта чпу-склад.рф в robo-sklad/universal-cnc: ветка от свежего main, сборка генераторами, PR на русском; в main не пушить и не сливать.",
+      "defaultEnabled": true,
+      "keywords": [
+        "github",
+        "гитхаб",
+        "сайт",
+        "чпу-склад",
+        "карточка",
+        "станок",
+        "pull request",
+        "PR",
+        "universal-cnc"
       ]
     }
   ]
