@@ -4,7 +4,7 @@
     "name": "robo-sklad"
   },
   "metadata": {
-    "description": "Навыки OpenHands: общий Chrome на VPS и публикация карточек сайта чпу-склад.рф в GitHub.",
+    "description": "Навыки OpenHands: общий Chrome на VPS, публикация карточек сайта чпу-склад.рф в GitHub и передача капчи владельцу в VNC.",
     "maintainer": "robo-sklad"
   },
   "plugins": [
@@ -39,6 +39,21 @@
         "pull request",
         "PR",
         "universal-cnc"
+      ]
+    },
+    {
+      "name": "captcha-handoff",
+      "source": "./skills/captcha-handoff",
+      "description": "Капчи и экраны входа на Taobao, AliExpress и подобных сайтах бот не решает: останавливается, пишет Александру и ждёт, пока он пройдёт проверку в VNC.",
+      "defaultEnabled": true,
+      "keywords": [
+        "капча",
+        "captcha",
+        "слайдер",
+        "punish",
+        "x5sec",
+        "baxia",
+        "проверка"
       ]
     }
   ]
