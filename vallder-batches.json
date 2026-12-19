@@ -1,0 +1,1411 @@
+{
+ "source": "vallder.com sitemaps 2026-12-19",
+ "eur_rub": 89.3788,
+ "total": 216,
+ "batches": [
+  {
+   "batch": 2,
+   "branch": "feat/vallder-batch-2",
+   "sku_from": 30371,
+   "sku_to": 30388,
+   "status": "todo",
+   "items": [
+    {
+     "sku": 30371,
+     "category": "aluminum-profiles-accessories/aluminum-profile-accessories",
+     "slug": "45-angle-connector",
+     "url": "https://vallder.com/product/45-angle-connector/"
+    },
+    {
+     "sku": 30372,
+     "category": "aluminum-profiles-accessories/aluminum-profile-accessories",
+     "slug": "angled-side-bracket",
+     "url": "https://vallder.com/product/angled-side-bracket/"
+    },
+    {
+     "sku": 30373,
+     "category": "aluminum-profiles-accessories/aluminum-profile-accessories",
+     "slug": "corner-cube-connector",
+     "url": "https://vallder.com/product/corner-cube-connector/"
+    },
+    {
+     "sku": 30374,
+     "category": "aluminum-profiles-accessories/aluminum-profile-accessories",
+     "slug": "door-ball-latch",
+     "url": "https://vallder.com/product/door-ball-latch/"
+    },
+    {
+     "sku": 30375,
+     "category": "aluminum-profiles-accessories/aluminum-profile-accessories",
+     "slug": "end-connection-plate",
+     "url": "https://vallder.com/product/end-connection-plate/"
+    },
+    {
+     "sku": 30376,
+     "category": "aluminum-profiles-accessories/aluminum-profile-accessories",
+     "slug": "hinge-bracket",
+     "url": "https://vallder.com/product/hinge-bracket/"
+    },
+    {
+     "sku": 30377,
+     "category": "aluminum-profiles-accessories/aluminum-profile-accessories",
+     "slug": "hinges-for-alu-profiles",
+     "url": "https://vallder.com/product/hinges-for-alu-profiles/"
+    },
+    {
+     "sku": 30378,
+     "category": "aluminum-profiles-accessories/aluminum-profile-accessories",
+     "slug": "l-angle-bracket",
+     "url": "https://vallder.com/product/l-angle-bracket/"
+    },
+    {
+     "sku": 30379,
+     "category": "aluminum-profiles-accessories/aluminum-profile-accessories",
+     "slug": "m503-magnetic-dro",
+     "url": "https://vallder.com/product/m503-magnetic-dro/"
+    },
+    {
+     "sku": 30380,
+     "category": "aluminum-profiles-accessories/aluminum-profile-accessories",
+     "slug": "plastic-handle",
+     "url": "https://vallder.com/product/plastic-handle/"
+    },
+    {
+     "sku": 30381,
+     "category": "aluminum-profiles-accessories/aluminum-profile-accessories",
+     "slug": "plastic-handle-heavy",
+     "url": "https://vallder.com/product/plastic-handle-heavy/"
+    },
+    {
+     "sku": 30382,
+     "category": "aluminum-profiles-accessories/aluminum-profile-accessories",
+     "slug": "right-angle-bracket",
+     "url": "https://vallder.com/product/right-angle-bracket/"
+    },
+    {
+     "sku": 30383,
+     "category": "aluminum-profiles-accessories/aluminum-profile-accessories",
+     "slug": "self-adhesive-metric-ruler",
+     "url": "https://vallder.com/product/self-adhesive-metric-ruler/"
+    },
+    {
+     "sku": 30384,
+     "category": "aluminum-profiles-accessories/aluminum-profile-accessories",
+     "slug": "spring-bracket",
+     "url": "https://vallder.com/product/spring-bracket/"
+    },
+    {
+     "sku": 30385,
+     "category": "aluminum-profiles-accessories/aluminum-profile-accessories",
+     "slug": "t-slot-wire-mesh-clip",
+     "url": "https://vallder.com/product/t-slot-wire-mesh-clip/"
+    },
+    {
+     "sku": 30386,
+     "category": "aluminum-profiles-accessories/aluminum-profile-accessories",
+     "slug": "universal-corner-joint-30-40",
+     "url": "https://vallder.com/product/universal-corner-joint-30-40/"
+    },
+    {
+     "sku": 30387,
+     "category": "aluminum-profiles-accessories/aluminum-profile-accessories",
+     "slug": "whistle-connector",
+     "url": "https://vallder.com/product/whistle-connector/"
+    },
+    {
+     "sku": 30388,
+     "category": "aluminum-profiles-accessories/aluminum-profiles",
+     "slug": "alu-profile-180x20",
+     "url": "https://vallder.com/product/alu-profile-180x20/"
+    }
+   ]
+  },
+  {
+   "batch": 3,
+   "branch": "feat/vallder-batch-3",
+   "sku_from": 30389,
+   "sku_to": 30406,
+   "status": "todo",
+   "items": [
+    {
+     "sku": 30389,
+     "category": "aluminum-profiles-accessories/aluminum-profiles",
+     "slug": "alu-profile-30x30",
+     "url": "https://vallder.com/product/alu-profile-30x30/"
+    },
+    {
+     "sku": 30390,
+     "category": "aluminum-profiles-accessories/aluminum-profiles",
+     "slug": "aluminium-flat-bar",
+     "url": "https://vallder.com/product/aluminium-flat-bar/"
+    },
+    {
+     "sku": 30391,
+     "category": "aluminum-profiles-accessories/aluminum-profiles",
+     "slug": "cnc-x-axis-alu-profile-200x96",
+     "url": "https://vallder.com/product/cnc-x-axis-alu-profile-200x96/"
+    },
+    {
+     "sku": 30392,
+     "category": "aluminum-profiles-accessories/aluminum-profiles",
+     "slug": "cnc-x-axis-heavy-alu-profile-235x125",
+     "url": "https://vallder.com/product/cnc-x-axis-heavy-alu-profile-235x125/"
+    },
+    {
+     "sku": 30393,
+     "category": "aluminum-profiles-accessories/aluminum-profiles",
+     "slug": "cnc-y-axis-alu-profile-215x126",
+     "url": "https://vallder.com/product/cnc-y-axis-alu-profile-215x126/"
+    },
+    {
+     "sku": 30394,
+     "category": "aluminum-profiles-accessories/bolts-nuts",
+     "slug": "alu-profile-length-extension",
+     "url": "https://vallder.com/product/alu-profile-length-extension/"
+    },
+    {
+     "sku": 30395,
+     "category": "aluminum-profiles-accessories/bolts-nuts",
+     "slug": "flat-socket-bolt",
+     "url": "https://vallder.com/product/flat-socket-bolt/"
+    },
+    {
+     "sku": 30396,
+     "category": "aluminum-profiles-accessories/bolts-nuts",
+     "slug": "hammer-t-bolt",
+     "url": "https://vallder.com/product/hammer-t-bolt/"
+    },
+    {
+     "sku": 30397,
+     "category": "aluminum-profiles-accessories/bolts-nuts",
+     "slug": "hammer-t-nut",
+     "url": "https://vallder.com/product/hammer-t-nut/"
+    },
+    {
+     "sku": 30398,
+     "category": "aluminum-profiles-accessories/bolts-nuts",
+     "slug": "round-head-socket-bolt",
+     "url": "https://vallder.com/product/round-head-socket-bolt/"
+    },
+    {
+     "sku": 30399,
+     "category": "aluminum-profiles-accessories/bolts-nuts",
+     "slug": "round-head-socket-bolt-inox-a2",
+     "url": "https://vallder.com/product/round-head-socket-bolt-inox-a2/"
+    },
+    {
+     "sku": 30400,
+     "category": "aluminum-profiles-accessories/bolts-nuts",
+     "slug": "self-tapping-sleeve",
+     "url": "https://vallder.com/product/self-tapping-sleeve/"
+    },
+    {
+     "sku": 30401,
+     "category": "aluminum-profiles-accessories/bolts-nuts",
+     "slug": "socket-bolts",
+     "url": "https://vallder.com/product/socket-bolts/"
+    },
+    {
+     "sku": 30402,
+     "category": "aluminum-profiles-accessories/bolts-nuts",
+     "slug": "socket-bolts-inox-a2",
+     "url": "https://vallder.com/product/socket-bolts-inox-a2/"
+    },
+    {
+     "sku": 30403,
+     "category": "aluminum-profiles-accessories/bolts-nuts",
+     "slug": "spring-t-nut",
+     "url": "https://vallder.com/product/spring-t-nut/"
+    },
+    {
+     "sku": 30404,
+     "category": "aluminum-profiles-accessories/bolts-nuts",
+     "slug": "t-slot-nut",
+     "url": "https://vallder.com/product/t-slot-nut/"
+    },
+    {
+     "sku": 30405,
+     "category": "levelling-feet-casters-wheels/levelling-feets-casters",
+     "slug": "adjustable-leveling-feet",
+     "url": "https://vallder.com/product/adjustable-leveling-feet/"
+    },
+    {
+     "sku": 30406,
+     "category": "levelling-feet-casters-wheels/levelling-feets-casters",
+     "slug": "leveling-caster-foot",
+     "url": "https://vallder.com/product/leveling-caster-foot/"
+    }
+   ]
+  },
+  {
+   "batch": 4,
+   "branch": "feat/vallder-batch-4",
+   "sku_from": 30407,
+   "sku_to": 30424,
+   "status": "todo",
+   "items": [
+    {
+     "sku": 30407,
+     "category": "levelling-feet-casters-wheels/levelling-feets-casters",
+     "slug": "stainless-steel-leveling-feet",
+     "url": "https://vallder.com/product/stainless-steel-leveling-feet/"
+    },
+    {
+     "sku": 30408,
+     "category": "cnc-mechanical-components/ball-screw-support",
+     "slug": "angular-contact-bearings-sets",
+     "url": "https://vallder.com/product/angular-contact-bearings-sets/"
+    },
+    {
+     "sku": 30409,
+     "category": "cnc-mechanical-components/ball-screw-support",
+     "slug": "bf-type",
+     "url": "https://vallder.com/product/bf-type/"
+    },
+    {
+     "sku": 30410,
+     "category": "cnc-mechanical-components/ball-screw-support",
+     "slug": "bk-type",
+     "url": "https://vallder.com/product/bk-type/"
+    },
+    {
+     "sku": 30411,
+     "category": "cnc-mechanical-components/ball-screw-support",
+     "slug": "ff-type",
+     "url": "https://vallder.com/product/ff-type/"
+    },
+    {
+     "sku": 30412,
+     "category": "cnc-mechanical-components/ball-screw-support",
+     "slug": "fk-type",
+     "url": "https://vallder.com/product/fk-type/"
+    },
+    {
+     "sku": 30413,
+     "category": "cnc-mechanical-components/ball-screw-support",
+     "slug": "rbk-motor-bracket",
+     "url": "https://vallder.com/product/rbk-motor-bracket/"
+    },
+    {
+     "sku": 30414,
+     "category": "cnc-mechanical-components/ball-screws",
+     "slug": "ball-screw-nut-sfnu-sfa",
+     "url": "https://vallder.com/product/ball-screw-nut-sfnu-sfa/"
+    },
+    {
+     "sku": 30415,
+     "category": "cnc-mechanical-components/ball-screws",
+     "slug": "ball-screws-scr-ssr",
+     "url": "https://vallder.com/product/ball-screws-scr-ssr/"
+    },
+    {
+     "sku": 30416,
+     "category": "cnc-mechanical-components/ball-screws",
+     "slug": "dfnu-double-ball-screw-nut",
+     "url": "https://vallder.com/product/dfnu-double-ball-screw-nut/"
+    },
+    {
+     "sku": 30417,
+     "category": "cnc-mechanical-components/ball-screws",
+     "slug": "dfu-double-ball-screw-nut",
+     "url": "https://vallder.com/product/dfu-double-ball-screw-nut/"
+    },
+    {
+     "sku": 30418,
+     "category": "cnc-mechanical-components/linear-bearings",
+     "slug": "lm-luu",
+     "url": "https://vallder.com/product/lm-luu/"
+    },
+    {
+     "sku": 30419,
+     "category": "cnc-mechanical-components/linear-bearings",
+     "slug": "lm-uu",
+     "url": "https://vallder.com/product/lm-uu/"
+    },
+    {
+     "sku": 30420,
+     "category": "cnc-mechanical-components/linear-bearings",
+     "slug": "lmf-luu",
+     "url": "https://vallder.com/product/lmf-luu/"
+    },
+    {
+     "sku": 30421,
+     "category": "cnc-mechanical-components/linear-bearings",
+     "slug": "lmf-uu",
+     "url": "https://vallder.com/product/lmf-uu/"
+    },
+    {
+     "sku": 30422,
+     "category": "cnc-mechanical-components/linear-bearings",
+     "slug": "lmk-luu",
+     "url": "https://vallder.com/product/lmk-luu/"
+    },
+    {
+     "sku": 30423,
+     "category": "cnc-mechanical-components/linear-bearings",
+     "slug": "lmk-uu",
+     "url": "https://vallder.com/product/lmk-uu/"
+    },
+    {
+     "sku": 30424,
+     "category": "cnc-mechanical-components/linear-bearings",
+     "slug": "sbr-luu",
+     "url": "https://vallder.com/product/sbr-luu/"
+    }
+   ]
+  },
+  {
+   "batch": 5,
+   "branch": "feat/vallder-batch-5",
+   "sku_from": 30425,
+   "sku_to": 30442,
+   "status": "todo",
+   "items": [
+    {
+     "sku": 30425,
+     "category": "cnc-mechanical-components/linear-bearings",
+     "slug": "sbr-uu",
+     "url": "https://vallder.com/product/sbr-uu/"
+    },
+    {
+     "sku": 30426,
+     "category": "cnc-mechanical-components/linear-bearings",
+     "slug": "scs-luu",
+     "url": "https://vallder.com/product/scs-luu/"
+    },
+    {
+     "sku": 30427,
+     "category": "cnc-mechanical-components/linear-bearings",
+     "slug": "scs-uu",
+     "url": "https://vallder.com/product/scs-uu/"
+    },
+    {
+     "sku": 30428,
+     "category": "cnc-mechanical-components/linear-bearings",
+     "slug": "tbr-uu",
+     "url": "https://vallder.com/product/tbr-uu/"
+    },
+    {
+     "sku": 30429,
+     "category": "cnc-mechanical-components/linear-guideways",
+     "slug": "ghh-linear-block",
+     "url": "https://vallder.com/product/ghh-linear-block/"
+    },
+    {
+     "sku": 30430,
+     "category": "cnc-mechanical-components/linear-guideways",
+     "slug": "ghr-linear-guideways",
+     "url": "https://vallder.com/product/ghr-linear-guideways/"
+    },
+    {
+     "sku": 30431,
+     "category": "cnc-mechanical-components/linear-guideways",
+     "slug": "ghw-linear-block",
+     "url": "https://vallder.com/product/ghw-linear-block/"
+    },
+    {
+     "sku": 30432,
+     "category": "cnc-mechanical-components/linear-guideways",
+     "slug": "hgh-linear-block",
+     "url": "https://vallder.com/product/hgh-linear-block/"
+    },
+    {
+     "sku": 30433,
+     "category": "cnc-mechanical-components/linear-guideways",
+     "slug": "hgw-linear-block",
+     "url": "https://vallder.com/product/hgw-linear-block/"
+    },
+    {
+     "sku": 30434,
+     "category": "cnc-mechanical-components/linear-guideways",
+     "slug": "pneumatic-linear-guide-rail-clamp",
+     "url": "https://vallder.com/product/pneumatic-linear-guide-rail-clamp/"
+    },
+    {
+     "sku": 30435,
+     "category": "cnc-mechanical-components/linear-shafts-supports",
+     "slug": "chromed-linear-shaft-guide",
+     "url": "https://vallder.com/product/chromed-linear-shaft-guide/"
+    },
+    {
+     "sku": 30436,
+     "category": "cnc-mechanical-components/linear-shafts-supports",
+     "slug": "cltam-shaft-support",
+     "url": "https://vallder.com/product/cltam-shaft-support/"
+    },
+    {
+     "sku": 30437,
+     "category": "cnc-mechanical-components/linear-shafts-supports",
+     "slug": "linear-shaft-positioning-limiter",
+     "url": "https://vallder.com/product/linear-shaft-positioning-limiter/"
+    },
+    {
+     "sku": 30438,
+     "category": "cnc-mechanical-components/linear-shafts-supports",
+     "slug": "sbr-linear-rail-guide",
+     "url": "https://vallder.com/product/sbr-linear-rail-guide/"
+    },
+    {
+     "sku": 30439,
+     "category": "cnc-mechanical-components/linear-shafts-supports",
+     "slug": "shaft-cross-connector",
+     "url": "https://vallder.com/product/shaft-cross-connector/"
+    },
+    {
+     "sku": 30440,
+     "category": "cnc-mechanical-components/linear-shafts-supports",
+     "slug": "shaft-support-shf",
+     "url": "https://vallder.com/product/shaft-support-shf/"
+    },
+    {
+     "sku": 30441,
+     "category": "cnc-mechanical-components/linear-shafts-supports",
+     "slug": "shaft-support-sk",
+     "url": "https://vallder.com/product/shaft-support-sk/"
+    },
+    {
+     "sku": 30442,
+     "category": "cnc-mechanical-components/linear-shafts-supports",
+     "slug": "shfl-shaft-support",
+     "url": "https://vallder.com/product/shfl-shaft-support/"
+    }
+   ]
+  },
+  {
+   "batch": 6,
+   "branch": "feat/vallder-batch-6",
+   "sku_from": 30443,
+   "sku_to": 30460,
+   "status": "todo",
+   "items": [
+    {
+     "sku": 30443,
+     "category": "gearboxes-reducers",
+     "slug": "helical-gear-hg",
+     "url": "https://vallder.com/product/helical-gear-hg/"
+    },
+    {
+     "sku": 30444,
+     "category": "gearboxes-reducers",
+     "slug": "helical-gearbox-dn-series",
+     "url": "https://vallder.com/product/helical-gearbox-dn-series/"
+    },
+    {
+     "sku": 30445,
+     "category": "gearboxes-reducers",
+     "slug": "planetary-reducer-peh90",
+     "url": "https://vallder.com/product/planetary-reducer-peh90/"
+    },
+    {
+     "sku": 30446,
+     "category": "gearboxes-reducers",
+     "slug": "rack-and-pinion-gearbox-3",
+     "url": "https://vallder.com/product/rack-and-pinion-gearbox-3/"
+    },
+    {
+     "sku": 30447,
+     "category": "gearboxes-reducers",
+     "slug": "straight-gearbox-pf-series",
+     "url": "https://vallder.com/product/straight-gearbox-pf-series/"
+    },
+    {
+     "sku": 30448,
+     "category": "gearboxes-reducers",
+     "slug": "straight-gearbox-pl-series",
+     "url": "https://vallder.com/product/straight-gearbox-pl-series/"
+    },
+    {
+     "sku": 30449,
+     "category": "gearboxes-reducers",
+     "slug": "straight-gearbox-plr-series",
+     "url": "https://vallder.com/product/straight-gearbox-plr-series/"
+    },
+    {
+     "sku": 30450,
+     "category": "centralized-lubrication",
+     "slug": "hand-tube-bender-ct-369fha",
+     "url": "https://vallder.com/product/hand-tube-bender-ct-369fha/"
+    },
+    {
+     "sku": 30451,
+     "category": "centralized-lubrication",
+     "slug": "high-pressure-tube",
+     "url": "https://vallder.com/product/high-pressure-tube/"
+    },
+    {
+     "sku": 30452,
+     "category": "centralized-lubrication",
+     "slug": "oil-brush-lubricator",
+     "url": "https://vallder.com/product/oil-brush-lubricator/"
+    },
+    {
+     "sku": 30453,
+     "category": "centralized-lubrication",
+     "slug": "oil-divider-bridge",
+     "url": "https://vallder.com/product/oil-divider-bridge/"
+    },
+    {
+     "sku": 30454,
+     "category": "centralized-lubrication",
+     "slug": "oil-nozzle-joint",
+     "url": "https://vallder.com/product/oil-nozzle-joint/"
+    },
+    {
+     "sku": 30455,
+     "category": "centralized-lubrication",
+     "slug": "oil-pipe-fittings",
+     "url": "https://vallder.com/product/oil-pipe-fittings/"
+    },
+    {
+     "sku": 30456,
+     "category": "centralized-lubrication",
+     "slug": "oil-sealing-plug",
+     "url": "https://vallder.com/product/oil-sealing-plug/"
+    },
+    {
+     "sku": 30457,
+     "category": "centralized-lubrication",
+     "slug": "oil-separator-block",
+     "url": "https://vallder.com/product/oil-separator-block/"
+    },
+    {
+     "sku": 30458,
+     "category": "centralized-lubrication",
+     "slug": "oil-t-distributor",
+     "url": "https://vallder.com/product/oil-t-distributor/"
+    },
+    {
+     "sku": 30459,
+     "category": "centralized-lubrication",
+     "slug": "resistance-type-oil-distributor",
+     "url": "https://vallder.com/product/resistance-type-oil-distributor/"
+    },
+    {
+     "sku": 30460,
+     "category": "centralized-lubrication",
+     "slug": "spring-tube-protector",
+     "url": "https://vallder.com/product/spring-tube-protector/"
+    }
+   ]
+  },
+  {
+   "batch": 7,
+   "branch": "feat/vallder-batch-7",
+   "sku_from": 30461,
+   "sku_to": 30478,
+   "status": "todo",
+   "items": [
+    {
+     "sku": 30461,
+     "category": "centralized-lubrication",
+     "slug": "tube-cutter-3-16",
+     "url": "https://vallder.com/product/tube-cutter-3-16/"
+    },
+    {
+     "sku": 30462,
+     "category": "cnc-popular-components/3d-printer-parts",
+     "slug": "2gt-idler-pulleys",
+     "url": "https://vallder.com/product/2gt-idler-pulleys/"
+    },
+    {
+     "sku": 30463,
+     "category": "cnc-popular-components/3d-printer-parts",
+     "slug": "couplings-for-3d-printers",
+     "url": "https://vallder.com/product/couplings-for-3d-printers/"
+    },
+    {
+     "sku": 30464,
+     "category": "cnc-popular-components/3d-printer-parts",
+     "slug": "flat-nema17-holder-2",
+     "url": "https://vallder.com/product/flat-nema17-holder-2/"
+    },
+    {
+     "sku": 30465,
+     "category": "cnc-popular-components/3d-printer-parts",
+     "slug": "gt2-timing-belt-closed",
+     "url": "https://vallder.com/product/gt2-timing-belt-closed/"
+    },
+    {
+     "sku": 30466,
+     "category": "cnc-popular-components/3d-printer-parts",
+     "slug": "gt2-timing-pulley",
+     "url": "https://vallder.com/product/gt2-timing-pulley/"
+    },
+    {
+     "sku": 30467,
+     "category": "cnc-popular-components/3d-printer-parts",
+     "slug": "mks-servo42c",
+     "url": "https://vallder.com/product/mks-servo42c/"
+    },
+    {
+     "sku": 30468,
+     "category": "cnc-popular-components/3d-printer-parts",
+     "slug": "simple-rigid-couplings-for-3d-printers",
+     "url": "https://vallder.com/product/simple-rigid-couplings-for-3d-printers/"
+    },
+    {
+     "sku": 30469,
+     "category": "cnc-popular-components/3d-printer-parts",
+     "slug": "t8-adjustable-screw-support",
+     "url": "https://vallder.com/product/t8-adjustable-screw-support/"
+    },
+    {
+     "sku": 30470,
+     "category": "cnc-popular-components/3d-printer-parts",
+     "slug": "t8-screw-nut-for-3d-printer",
+     "url": "https://vallder.com/product/t8-screw-nut-for-3d-printer/"
+    },
+    {
+     "sku": 30471,
+     "category": "cnc-popular-components/3d-printer-parts",
+     "slug": "t8-screw-shaft-collar",
+     "url": "https://vallder.com/product/t8-screw-shaft-collar/"
+    },
+    {
+     "sku": 30472,
+     "category": "cnc-popular-components/3d-printer-parts",
+     "slug": "timing-belt-gt2-6mm",
+     "url": "https://vallder.com/product/timing-belt-gt2-6mm/"
+    },
+    {
+     "sku": 30473,
+     "category": "cnc-popular-components/3d-printer-parts",
+     "slug": "z-axis-nema17-holder",
+     "url": "https://vallder.com/product/z-axis-nema17-holder/"
+    },
+    {
+     "sku": 30474,
+     "category": "cnc-popular-components/ac-servo",
+     "slug": "ac-servo-cz",
+     "url": "https://vallder.com/product/ac-servo-cz/"
+    },
+    {
+     "sku": 30475,
+     "category": "cnc-popular-components/ac-servo",
+     "slug": "maxsine-ac-servo",
+     "url": "https://vallder.com/product/maxsine-ac-servo/"
+    },
+    {
+     "sku": 30476,
+     "category": "cnc-popular-components/ac-servo",
+     "slug": "pmsm-ac-servo",
+     "url": "https://vallder.com/product/pmsm-ac-servo/"
+    },
+    {
+     "sku": 30477,
+     "category": "cnc-popular-components/cnc-pc-cards",
+     "slug": "lpt-cable",
+     "url": "https://vallder.com/product/lpt-cable/"
+    },
+    {
+     "sku": 30478,
+     "category": "cnc-popular-components/cnc-pc-cards",
+     "slug": "mach3-5-axis-board",
+     "url": "https://vallder.com/product/mach3-5-axis-board/"
+    }
+   ]
+  },
+  {
+   "batch": 8,
+   "branch": "feat/vallder-batch-8",
+   "sku_from": 30479,
+   "sku_to": 30496,
+   "status": "todo",
+   "items": [
+    {
+     "sku": 30479,
+     "category": "cnc-popular-components/cnc-pc-cards",
+     "slug": "nvem-cnc-ethernet-controller",
+     "url": "https://vallder.com/product/nvem-cnc-ethernet-controller/"
+    },
+    {
+     "sku": 30480,
+     "category": "cnc-popular-components/cnc-pc-cards",
+     "slug": "usb-mach3-4-axis-controller",
+     "url": "https://vallder.com/product/usb-mach3-4-axis-controller/"
+    },
+    {
+     "sku": 30481,
+     "category": "cnc-popular-components/cnc-pendants",
+     "slug": "mpg-hand-wheel",
+     "url": "https://vallder.com/product/mpg-hand-wheel/"
+    },
+    {
+     "sku": 30482,
+     "category": "cnc-popular-components/cnc-pendants",
+     "slug": "mpg6aa",
+     "url": "https://vallder.com/product/mpg6aa/"
+    },
+    {
+     "sku": 30483,
+     "category": "cnc-popular-components/cnc-spindle-accessories",
+     "slug": "dust-collector",
+     "url": "https://vallder.com/product/dust-collector/"
+    },
+    {
+     "sku": 30484,
+     "category": "cnc-popular-components/cnc-spindle-accessories",
+     "slug": "dust-collector-brush",
+     "url": "https://vallder.com/product/dust-collector-brush/"
+    },
+    {
+     "sku": 30485,
+     "category": "cnc-popular-components/cnc-spindle-accessories",
+     "slug": "dust-collector-v1",
+     "url": "https://vallder.com/product/dust-collector-v1/"
+    },
+    {
+     "sku": 30486,
+     "category": "cnc-popular-components/cnc-spindle-accessories",
+     "slug": "er-collets-lc",
+     "url": "https://vallder.com/product/er-collets-lc/"
+    },
+    {
+     "sku": 30487,
+     "category": "cnc-popular-components/cnc-spindle-accessories",
+     "slug": "hose-for-spindle-cooling",
+     "url": "https://vallder.com/product/hose-for-spindle-cooling/"
+    },
+    {
+     "sku": 30488,
+     "category": "cnc-popular-components/cnc-spindle-accessories",
+     "slug": "spindle-bracket-holder",
+     "url": "https://vallder.com/product/spindle-bracket-holder/"
+    },
+    {
+     "sku": 30489,
+     "category": "cnc-popular-components/cnc-spindle-inverters",
+     "slug": "atc-spindle-3-0kw",
+     "url": "https://vallder.com/product/atc-spindle-3-0kw/"
+    },
+    {
+     "sku": 30490,
+     "category": "cnc-popular-components/cnc-spindle-inverters",
+     "slug": "folinn-h110-frequency-inverter",
+     "url": "https://vallder.com/product/folinn-h110-frequency-inverter/"
+    },
+    {
+     "sku": 30491,
+     "category": "cnc-popular-components/cnc-spindle-inverters",
+     "slug": "gdl60-30-24z-6kw",
+     "url": "https://vallder.com/product/gdl60-30-24z-6kw/"
+    },
+    {
+     "sku": 30492,
+     "category": "cnc-popular-components/cnc-spindle-inverters",
+     "slug": "gdl70-24z-9",
+     "url": "https://vallder.com/product/gdl70-24z-9/"
+    },
+    {
+     "sku": 30493,
+     "category": "cnc-popular-components/cnc-spindle-inverters",
+     "slug": "gdl80-atc-spindle",
+     "url": "https://vallder.com/product/gdl80-atc-spindle/"
+    },
+    {
+     "sku": 30494,
+     "category": "cnc-popular-components/cnc-spindle-inverters",
+     "slug": "gdz-atc-4-5kw",
+     "url": "https://vallder.com/product/gdz-atc-4-5kw/"
+    },
+    {
+     "sku": 30495,
+     "category": "cnc-popular-components/cnc-spindle-inverters",
+     "slug": "gdz80x73-air-cooled-spindle",
+     "url": "https://vallder.com/product/gdz80x73-air-cooled-spindle/"
+    },
+    {
+     "sku": 30496,
+     "category": "cnc-popular-components/cnc-spindle-inverters",
+     "slug": "water-cooled-spindle",
+     "url": "https://vallder.com/product/water-cooled-spindle/"
+    }
+   ]
+  },
+  {
+   "batch": 9,
+   "branch": "feat/vallder-batch-9",
+   "sku_from": 30497,
+   "sku_to": 30514,
+   "status": "todo",
+   "items": [
+    {
+     "sku": 30497,
+     "category": "cnc-popular-components/cnc-turning-milling-controllers",
+     "slug": "hf020-single-axis-controller",
+     "url": "https://vallder.com/product/hf020-single-axis-controller/"
+    },
+    {
+     "sku": 30498,
+     "category": "cnc-popular-components/cnc-turning-milling-controllers",
+     "slug": "nw-980tdca",
+     "url": "https://vallder.com/product/nw-980tdca/"
+    },
+    {
+     "sku": 30499,
+     "category": "cnc-popular-components/cnc-turning-milling-controllers",
+     "slug": "nw-990mdca",
+     "url": "https://vallder.com/product/nw-990mdca/"
+    },
+    {
+     "sku": 30500,
+     "category": "cnc-popular-components/cnc-turning-milling-controllers",
+     "slug": "nw-990tdca",
+     "url": "https://vallder.com/product/nw-990tdca/"
+    },
+    {
+     "sku": 30501,
+     "category": "cnc-popular-components/cnc-turning-milling-controllers",
+     "slug": "zk-smc01-single-axis-controller",
+     "url": "https://vallder.com/product/zk-smc01-single-axis-controller/"
+    },
+    {
+     "sku": 30502,
+     "category": "cnc-popular-components/couplings",
+     "slug": "e69-c06b",
+     "url": "https://vallder.com/product/e69-c06b/"
+    },
+    {
+     "sku": 30503,
+     "category": "cnc-popular-components/couplings",
+     "slug": "hb-couplings",
+     "url": "https://vallder.com/product/hb-couplings/"
+    },
+    {
+     "sku": 30504,
+     "category": "cnc-popular-components/couplings",
+     "slug": "ks19-24-06-06d",
+     "url": "https://vallder.com/product/ks19-24-06-06d/"
+    },
+    {
+     "sku": 30505,
+     "category": "cnc-popular-components/encoders",
+     "slug": "gts06-op-ra100a-2m",
+     "url": "https://vallder.com/product/gts06-op-ra100a-2m/"
+    },
+    {
+     "sku": 30506,
+     "category": "cnc-popular-components/encoders",
+     "slug": "gts06-op-ra360a-2m",
+     "url": "https://vallder.com/product/gts06-op-ra360a-2m/"
+    },
+    {
+     "sku": 30507,
+     "category": "cnc-popular-components/encoders",
+     "slug": "gts06-op-ra400a-2m",
+     "url": "https://vallder.com/product/gts06-op-ra400a-2m/"
+    },
+    {
+     "sku": 30508,
+     "category": "cnc-popular-components/frequency-inverters-accessories",
+     "slug": "cumark-es580-inverter",
+     "url": "https://vallder.com/product/cumark-es580-inverter/"
+    },
+    {
+     "sku": 30509,
+     "category": "cnc-popular-components/frequency-inverters-accessories",
+     "slug": "eds800",
+     "url": "https://vallder.com/product/eds800/"
+    },
+    {
+     "sku": 30510,
+     "category": "cnc-popular-components/frequency-inverters-accessories",
+     "slug": "en600-flux-vector",
+     "url": "https://vallder.com/product/en600-flux-vector/"
+    },
+    {
+     "sku": 30511,
+     "category": "cnc-popular-components/motor-brackets",
+     "slug": "motor-cube-bracket",
+     "url": "https://vallder.com/product/motor-cube-bracket/"
+    },
+    {
+     "sku": 30512,
+     "category": "cnc-popular-components/motor-brackets",
+     "slug": "nema23-motor-holder",
+     "url": "https://vallder.com/product/nema23-motor-holder/"
+    },
+    {
+     "sku": 30513,
+     "category": "motors",
+     "slug": "integrated-closed-loop-motors",
+     "url": "https://vallder.com/product/integrated-closed-loop-motors/"
+    },
+    {
+     "sku": 30514,
+     "category": "motors",
+     "slug": "servo-stepper-2-5-nm",
+     "url": "https://vallder.com/product/servo-stepper-2-5-nm/"
+    }
+   ]
+  },
+  {
+   "batch": 10,
+   "branch": "feat/vallder-batch-10",
+   "sku_from": 30515,
+   "sku_to": 30532,
+   "status": "todo",
+   "items": [
+    {
+     "sku": 30515,
+     "category": "motors",
+     "slug": "servo-stepper-5-0-nm-12-5-nm",
+     "url": "https://vallder.com/product/servo-stepper-5-0-nm-12-5-nm/"
+    },
+    {
+     "sku": 30516,
+     "category": "motors",
+     "slug": "stepper-motors-3",
+     "url": "https://vallder.com/product/stepper-motors-3/"
+    },
+    {
+     "sku": 30517,
+     "category": "stepper-motor-drivers",
+     "slug": "dm860h-stepper-driver",
+     "url": "https://vallder.com/product/dm860h-stepper-driver/"
+    },
+    {
+     "sku": 30518,
+     "category": "ac-dc-motors-controls/dc-motors-pwm",
+     "slug": "pwm-dc-speed-controller",
+     "url": "https://vallder.com/product/pwm-dc-speed-controller/"
+    },
+    {
+     "sku": 30519,
+     "category": "sensors-switches",
+     "slug": "az-limit-switches",
+     "url": "https://vallder.com/product/az-limit-switches/"
+    },
+    {
+     "sku": 30520,
+     "category": "sensors-switches",
+     "slug": "ee-sx670-wr-slot-type-opto-sensor",
+     "url": "https://vallder.com/product/ee-sx670-wr-slot-type-opto-sensor/"
+    },
+    {
+     "sku": 30521,
+     "category": "sensors-switches",
+     "slug": "foot-switch-f-1",
+     "url": "https://vallder.com/product/foot-switch-f-1/"
+    },
+    {
+     "sku": 30522,
+     "category": "sensors-switches",
+     "slug": "foot-switch-fsc-1",
+     "url": "https://vallder.com/product/foot-switch-fsc-1/"
+    },
+    {
+     "sku": 30523,
+     "category": "sensors-switches",
+     "slug": "foot-switch-ftc-1",
+     "url": "https://vallder.com/product/foot-switch-ftc-1/"
+    },
+    {
+     "sku": 30524,
+     "category": "sensors-switches",
+     "slug": "lj12a3-4-z-proximity-sensor",
+     "url": "https://vallder.com/product/lj12a3-4-z-proximity-sensor/"
+    },
+    {
+     "sku": 30525,
+     "category": "sensors-switches",
+     "slug": "lsa-limit-switches",
+     "url": "https://vallder.com/product/lsa-limit-switches/"
+    },
+    {
+     "sku": 30526,
+     "category": "sensors-switches",
+     "slug": "sn04-proximity-sensor",
+     "url": "https://vallder.com/product/sn04-proximity-sensor/"
+    },
+    {
+     "sku": 30527,
+     "category": "sensors-switches",
+     "slug": "wlca-wld-limit-switches",
+     "url": "https://vallder.com/product/wlca-wld-limit-switches/"
+    },
+    {
+     "sku": 30528,
+     "category": "sensors-switches",
+     "slug": "yblx-me-limit-switches",
+     "url": "https://vallder.com/product/yblx-me-limit-switches/"
+    },
+    {
+     "sku": 30529,
+     "category": "tool-setters-touch-probe",
+     "slug": "3d-edge-finder-tp06-v6",
+     "url": "https://vallder.com/product/3d-edge-finder-tp06-v6/"
+    },
+    {
+     "sku": 30530,
+     "category": "relays",
+     "slug": "relay-module-board",
+     "url": "https://vallder.com/product/relay-module-board/"
+    },
+    {
+     "sku": 30531,
+     "category": "relays",
+     "slug": "solid-state-relay-ssr",
+     "url": "https://vallder.com/product/solid-state-relay-ssr/"
+    },
+    {
+     "sku": 30532,
+     "category": "relays",
+     "slug": "ssr-relay-holder",
+     "url": "https://vallder.com/product/ssr-relay-holder/"
+    }
+   ]
+  },
+  {
+   "batch": 11,
+   "branch": "feat/vallder-batch-11",
+   "sku_from": 30533,
+   "sku_to": 30550,
+   "status": "todo",
+   "items": [
+    {
+     "sku": 30533,
+     "category": "relays",
+     "slug": "ssr-relay-radiator-20a",
+     "url": "https://vallder.com/product/ssr-relay-radiator-20a/"
+    },
+    {
+     "sku": 30534,
+     "category": "relays",
+     "slug": "tkg2r-din-rail-relays-pnp-npn",
+     "url": "https://vallder.com/product/tkg2r-din-rail-relays-pnp-npn/"
+    },
+    {
+     "sku": 30535,
+     "category": "temperature-controllers",
+     "slug": "k-type-thermocouple",
+     "url": "https://vallder.com/product/k-type-thermocouple/"
+    },
+    {
+     "sku": 30536,
+     "category": "electric-components-sensors/cables",
+     "slug": "power-supply-cable",
+     "url": "https://vallder.com/product/power-supply-cable/"
+    },
+    {
+     "sku": 30537,
+     "category": "electric-components-sensors/cables",
+     "slug": "single-cable-wire",
+     "url": "https://vallder.com/product/single-cable-wire/"
+    },
+    {
+     "sku": 30538,
+     "category": "electric-components-sensors/cables",
+     "slug": "stepper-motor-cable",
+     "url": "https://vallder.com/product/stepper-motor-cable/"
+    },
+    {
+     "sku": 30539,
+     "category": "electric-components-sensors/connectors",
+     "slug": "gx16-aviation-connectors",
+     "url": "https://vallder.com/product/gx16-aviation-connectors/"
+    },
+    {
+     "sku": 30540,
+     "category": "electric-components-sensors/electrician-tools",
+     "slug": "automatic-wire-stripping-pliers",
+     "url": "https://vallder.com/product/automatic-wire-stripping-pliers/"
+    },
+    {
+     "sku": 30541,
+     "category": "electric-components-sensors/electrician-tools",
+     "slug": "finirsi-digital-oscilloscope-dso-tc3",
+     "url": "https://vallder.com/product/finirsi-digital-oscilloscope-dso-tc3/"
+    },
+    {
+     "sku": 30542,
+     "category": "electric-components-sensors/electrician-tools",
+     "slug": "hydraulic-hole-punch-tool",
+     "url": "https://vallder.com/product/hydraulic-hole-punch-tool/"
+    },
+    {
+     "sku": 30543,
+     "category": "electric-components-sensors/electrician-tools",
+     "slug": "plato-170-wire-cutter-pliers",
+     "url": "https://vallder.com/product/plato-170-wire-cutter-pliers/"
+    },
+    {
+     "sku": 30544,
+     "category": "electric-components-sensors/electrician-tools",
+     "slug": "proskit-pm-396f-cutting-pliers",
+     "url": "https://vallder.com/product/proskit-pm-396f-cutting-pliers/"
+    },
+    {
+     "sku": 30545,
+     "category": "electric-components-sensors/electrician-tools",
+     "slug": "ratcheting-crimping-tool",
+     "url": "https://vallder.com/product/ratcheting-crimping-tool/"
+    },
+    {
+     "sku": 30546,
+     "category": "electric-components-sensors/electrician-tools",
+     "slug": "self-adjusting-crimping-plier",
+     "url": "https://vallder.com/product/self-adjusting-crimping-plier/"
+    },
+    {
+     "sku": 30547,
+     "category": "electric-components-sensors/enclosures-cabinets",
+     "slug": "enclosure-cooling-fan",
+     "url": "https://vallder.com/product/enclosure-cooling-fan/"
+    },
+    {
+     "sku": 30548,
+     "category": "electric-components-sensors/laser",
+     "slug": "line-cross-laser",
+     "url": "https://vallder.com/product/line-cross-laser/"
+    },
+    {
+     "sku": 30549,
+     "category": "electric-components-sensors/power-supply-transformers",
+     "slug": "adjustable-dc-power-supply",
+     "url": "https://vallder.com/product/adjustable-dc-power-supply/"
+    },
+    {
+     "sku": 30550,
+     "category": "electric-components-sensors/power-supply-transformers",
+     "slug": "adjustable-power-supply-aps",
+     "url": "https://vallder.com/product/adjustable-power-supply-aps/"
+    }
+   ]
+  },
+  {
+   "batch": 12,
+   "branch": "feat/vallder-batch-12",
+   "sku_from": 30551,
+   "sku_to": 30568,
+   "status": "todo",
+   "items": [
+    {
+     "sku": 30551,
+     "category": "electric-components-sensors/power-supply-transformers",
+     "slug": "mdr-60-20-din-rail-power-supply",
+     "url": "https://vallder.com/product/mdr-60-20-din-rail-power-supply/"
+    },
+    {
+     "sku": 30552,
+     "category": "electric-components-sensors/power-supply-transformers",
+     "slug": "power-supply-sw",
+     "url": "https://vallder.com/product/power-supply-sw/"
+    },
+    {
+     "sku": 30553,
+     "category": "electric-components-sensors/power-supply-transformers",
+     "slug": "toroidal-transformer",
+     "url": "https://vallder.com/product/toroidal-transformer/"
+    },
+    {
+     "sku": 30554,
+     "category": "lighting-led-flood-lights/led-flood-light",
+     "slug": "workshop-led-lamp",
+     "url": "https://vallder.com/product/workshop-led-lamp/"
+    },
+    {
+     "sku": 30555,
+     "category": "water-pumps",
+     "slug": "bs6500-diaphragm-pump",
+     "url": "https://vallder.com/product/bs6500-diaphragm-pump/"
+    },
+    {
+     "sku": 30556,
+     "category": "water-pumps",
+     "slug": "water-pump-yb-3000",
+     "url": "https://vallder.com/product/water-pump-yb-3000/"
+    },
+    {
+     "sku": 30557,
+     "category": "ac-dc-pumps-cooling-system/cooling-system",
+     "slug": "cnc-mist-coolant",
+     "url": "https://vallder.com/product/cnc-mist-coolant/"
+    },
+    {
+     "sku": 30558,
+     "category": "cnc-turning-milling-clamping-tools/carving-engraving-tool",
+     "slug": "wct-deep-carving-tool",
+     "url": "https://vallder.com/product/wct-deep-carving-tool/"
+    },
+    {
+     "sku": 30559,
+     "category": "cnc-turning-milling-clamping-tools/clamping-tools-accessories",
+     "slug": "clamping-gasket-nut",
+     "url": "https://vallder.com/product/clamping-gasket-nut/"
+    },
+    {
+     "sku": 30560,
+     "category": "cnc-turning-milling-clamping-tools/clamping-tools-accessories",
+     "slug": "clamping-pressure-plate",
+     "url": "https://vallder.com/product/clamping-pressure-plate/"
+    },
+    {
+     "sku": 30561,
+     "category": "cnc-turning-milling-clamping-tools/clamping-tools-accessories",
+     "slug": "clamping-screw-rod",
+     "url": "https://vallder.com/product/clamping-screw-rod/"
+    },
+    {
+     "sku": 30562,
+     "category": "cnc-turning-milling-clamping-tools/clamping-tools-accessories",
+     "slug": "clamping-t-nut",
+     "url": "https://vallder.com/product/clamping-t-nut/"
+    },
+    {
+     "sku": 30563,
+     "category": "cnc-turning-milling-clamping-tools/clamping-tools-accessories",
+     "slug": "plastic-workpiece-fixture",
+     "url": "https://vallder.com/product/plastic-workpiece-fixture/"
+    },
+    {
+     "sku": 30564,
+     "category": "cnc-turning-milling-clamping-tools/clamping-tools-accessories",
+     "slug": "t-slot-clamping-kit",
+     "url": "https://vallder.com/product/t-slot-clamping-kit/"
+    },
+    {
+     "sku": 30565,
+     "category": "cnc-turning-milling-clamping-tools/cnc-cutting-milling-tools",
+     "slug": "end-mill-carbide-cutter-ls",
+     "url": "https://vallder.com/product/end-mill-carbide-cutter-ls/"
+    },
+    {
+     "sku": 30566,
+     "category": "cnc-turning-milling-clamping-tools/cnc-cutting-milling-tools",
+     "slug": "hssal-end-mill",
+     "url": "https://vallder.com/product/hssal-end-mill/"
+    },
+    {
+     "sku": 30567,
+     "category": "cnc-turning-milling-clamping-tools/cnc-milling-drilling-vise",
+     "slug": "precision-ground-parallels-for-machine-vise",
+     "url": "https://vallder.com/product/precision-ground-parallels-for-machine-vise/"
+    },
+    {
+     "sku": 30568,
+     "category": "cnc-turning-milling-clamping-tools/drilling",
+     "slug": "stepped-drills",
+     "url": "https://vallder.com/product/stepped-drills/"
+    }
+   ]
+  },
+  {
+   "batch": 13,
+   "branch": "feat/vallder-batch-13",
+   "sku_from": 30569,
+   "sku_to": 30586,
+   "status": "todo",
+   "items": [
+    {
+     "sku": 30569,
+     "category": "cnc-turning-milling-clamping-tools/milling-tool-holders-accessories",
+     "slug": "bt40-er-collet-tool-holder",
+     "url": "https://vallder.com/product/bt40-er-collet-tool-holder/"
+    },
+    {
+     "sku": 30570,
+     "category": "cnc-turning-milling-clamping-tools/milling-tool-holders-accessories",
+     "slug": "bt40-tool-holder-tightening",
+     "url": "https://vallder.com/product/bt40-tool-holder-tightening/"
+    },
+    {
+     "sku": 30571,
+     "category": "cnc-turning-milling-clamping-tools/milling-tool-holders-accessories",
+     "slug": "cnc-drill-chuck",
+     "url": "https://vallder.com/product/cnc-drill-chuck/"
+    },
+    {
+     "sku": 30572,
+     "category": "cnc-turning-milling-clamping-tools/milling-tool-holders-accessories",
+     "slug": "nbt30-er32-tool-holder-set",
+     "url": "https://vallder.com/product/nbt30-er32-tool-holder-set/"
+    },
+    {
+     "sku": 30573,
+     "category": "cnc-turning-milling-clamping-tools/milling-tool-holders-accessories",
+     "slug": "pull-stud-retention-knob",
+     "url": "https://vallder.com/product/pull-stud-retention-knob/"
+    },
+    {
+     "sku": 30574,
+     "category": "cnc-plasma-gas/accessories-for-plasma-oxy",
+     "slug": "plasma-torch-anticollision-holder",
+     "url": "https://vallder.com/product/plasma-torch-anticollision-holder/"
+    },
+    {
+     "sku": 30575,
+     "category": "cnc-plasma-gas/accessories-for-plasma-oxy",
+     "slug": "z-axis-torch-lifter",
+     "url": "https://vallder.com/product/z-axis-torch-lifter/"
+    },
+    {
+     "sku": 30576,
+     "category": "cnc-plasma-gas/cnc-plasma-cutters",
+     "slug": "cnc-plasma-cutter",
+     "url": "https://vallder.com/product/cnc-plasma-cutter/"
+    },
+    {
+     "sku": 30577,
+     "category": "cnc-plasma-gas/cnc-plasma-cutters",
+     "slug": "lgk-plasma-cutter",
+     "url": "https://vallder.com/product/lgk-plasma-cutter/"
+    },
+    {
+     "sku": 30578,
+     "category": "cnc-plasma-gas/cnc-plasma-cutters",
+     "slug": "p80-plasma-cnc-torch",
+     "url": "https://vallder.com/product/p80-plasma-cnc-torch/"
+    },
+    {
+     "sku": 30579,
+     "category": "cnc-plasma-gas/cnc-plasma-cutters",
+     "slug": "yk100-plasma-cnc-torch",
+     "url": "https://vallder.com/product/yk100-plasma-cnc-torch/"
+    },
+    {
+     "sku": 30580,
+     "category": "cnc-plasma-gas/oxy-fuel-cutting",
+     "slug": "oxy-fuel-cutting-nozzle",
+     "url": "https://vallder.com/product/oxy-fuel-cutting-nozzle/"
+    },
+    {
+     "sku": 30581,
+     "category": "cnc-plasma-gas/oxy-fuel-cutting",
+     "slug": "oxy-fuel-cutting-torch-3",
+     "url": "https://vallder.com/product/oxy-fuel-cutting-torch-3/"
+    },
+    {
+     "sku": 30582,
+     "category": "cnc-plasma-gas/plasma-oxy-cnc-controllers",
+     "slug": "f1510-r-remote-control-for-plasma-controller",
+     "url": "https://vallder.com/product/f1510-r-remote-control-for-plasma-controller/"
+    },
+    {
+     "sku": 30583,
+     "category": "cnc-plasma-gas/plasma-oxy-cnc-controllers",
+     "slug": "f2100b-plasma-cnc",
+     "url": "https://vallder.com/product/f2100b-plasma-cnc/"
+    },
+    {
+     "sku": 30584,
+     "category": "cnc-plasma-gas/plasma-oxy-cnc-controllers",
+     "slug": "plasma-thc-hp105",
+     "url": "https://vallder.com/product/plasma-thc-hp105/"
+    },
+    {
+     "sku": 30585,
+     "category": "uncategorized",
+     "slug": "dro-1-axis-kit",
+     "url": "https://vallder.com/product/dro-1-axis-kit/"
+    },
+    {
+     "sku": 30586,
+     "category": "uncategorized",
+     "slug": "scale-reading-head",
+     "url": "https://vallder.com/product/scale-reading-head/"
+    }
+   ]
+  }
+ ]
+}
