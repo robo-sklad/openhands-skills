@@ -8,7 +8,7 @@
    "branch": "feat/vallder-batch-2",
    "sku_from": 30371,
    "sku_to": 30388,
-   "status": "todo",
+   "status": "done",
    "items": [
     {
      "sku": 30371,
@@ -125,7 +125,7 @@
    "branch": "feat/vallder-batch-3",
    "sku_from": 30389,
    "sku_to": 30406,
-   "status": "todo",
+   "status": "done",
    "items": [
     {
      "sku": 30389,
@@ -242,7 +242,7 @@
    "branch": "feat/vallder-batch-4",
    "sku_from": 30407,
    "sku_to": 30424,
-   "status": "todo",
+   "status": "done",
    "items": [
     {
      "sku": 30407,
@@ -359,7 +359,7 @@
    "branch": "feat/vallder-batch-5",
    "sku_from": 30425,
    "sku_to": 30442,
-   "status": "todo",
+   "status": "done",
    "items": [
     {
      "sku": 30425,
@@ -476,7 +476,7 @@
    "branch": "feat/vallder-batch-6",
    "sku_from": 30443,
    "sku_to": 30460,
-   "status": "todo",
+   "status": "done",
    "items": [
     {
      "sku": 30443,
@@ -593,7 +593,7 @@
    "branch": "feat/vallder-batch-7",
    "sku_from": 30461,
    "sku_to": 30478,
-   "status": "todo",
+   "status": "done",
    "items": [
     {
      "sku": 30461,
@@ -710,7 +710,7 @@
    "branch": "feat/vallder-batch-8",
    "sku_from": 30479,
    "sku_to": 30496,
-   "status": "todo",
+   "status": "done",
    "items": [
     {
      "sku": 30479,
@@ -827,7 +827,7 @@
    "branch": "feat/vallder-batch-9",
    "sku_from": 30497,
    "sku_to": 30514,
-   "status": "todo",
+   "status": "done",
    "items": [
     {
      "sku": 30497,
@@ -944,7 +944,7 @@
    "branch": "feat/vallder-batch-10",
    "sku_from": 30515,
    "sku_to": 30532,
-   "status": "todo",
+   "status": "done",
    "items": [
     {
      "sku": 30515,
@@ -1061,7 +1061,7 @@
    "branch": "feat/vallder-batch-11",
    "sku_from": 30533,
    "sku_to": 30550,
-   "status": "todo",
+   "status": "done",
    "items": [
     {
      "sku": 30533,
@@ -1178,7 +1178,7 @@
    "branch": "feat/vallder-batch-12",
    "sku_from": 30551,
    "sku_to": 30568,
-   "status": "todo",
+   "status": "done",
    "items": [
     {
      "sku": 30551,
@@ -1295,7 +1295,7 @@
    "branch": "feat/vallder-batch-13",
    "sku_from": 30569,
    "sku_to": 30586,
-   "status": "todo",
+   "status": "done",
    "items": [
     {
      "sku": 30569,
